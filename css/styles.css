@@ -399,6 +399,38 @@ p {
   margin-top: var(--spacing-xs);
 }
 
+/* Past Events Toggle */
+.past-events-toggle {
+  margin-top: var(--spacing-sm);
+}
+
+.past-events-toggle summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.past-events-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+.past-events-toggle summary::before {
+  content: '▸';
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  transition: transform 0.2s ease;
+}
+
+.past-events-toggle[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.past-events-toggle .events-list {
+  margin-top: var(--spacing-md);
+}
+
 /* Writing Page */
 .substack-link {
   display: inline-flex;
