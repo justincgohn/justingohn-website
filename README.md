@@ -1,6 +1,6 @@
 # justingohn.com
 
-Personal website for Justin Gohn — commercial real estate appraiser and AI consultant.
+Personal website for Justin C Gohn CRE MAI — commercial real estate appraiser and AI consultant.
 
 ## Structure
 
