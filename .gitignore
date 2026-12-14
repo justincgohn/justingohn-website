@@ -24,3 +24,6 @@ credentials*.json
 token*.json
 secrets.toml
 service-account*.json
+
+# Build notes, kept on this Mac only
+CLAUDE.md
